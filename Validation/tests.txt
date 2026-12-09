@@ -1,0 +1,39 @@
+PASS Normal rock-holder recipe is preferred
+PASS Normal built rock holder is recognised
+PASS Rock-holder name variant is recognised
+PASS Advanced holder is excluded
+PASS Large holder is excluded
+PASS Stick holder is excluded
+PASS Unrelated shelf is excluded
+PASS Rock-only layout is accepted
+PASS Unset auxiliary layouts do not hide the rock source
+PASS Empty layout cannot be selected
+PASS Stick layout cannot be selected
+PASS Small-rock layout cannot be selected
+PASS Mixed resource holder cannot be selected
+PASS Duplicate views do not double a native slot quota
+PASS Largest native view limit represents the shared slot
+PASS Native limit is retained without a fixed guessed capacity
+PASS Unready native limit does not invent storage space
+PASS Invalid native limits do not become positive capacity
+PASS Skull fits empty holder
+PASS Exactly a native slot capacity fits
+PASS Final skull fills the last available space
+PASS Full holder rejects another skull
+PASS Batch cannot exceed remaining capacity
+PASS Normal rock is rejected
+PASS Long Stick from the separate mod is rejected
+PASS Zero-count deposits are rejected
+PASS Negative-count deposits are rejected
+PASS Negative stored counts are rejected
+PASS Unready capacity rejects deposits
+PASS Over-capacity save data cannot accept more items
+PASS Large native limits do not overflow the capacity check
+PASS Overflow-sized request cannot bypass the remaining space check
+PASS Structure IDs are distinct from Long Stick Storage and skull item IDs
+33 offline source-selection and storage-capacity scenarios passed. These do not execute the game.
+PASS 98 calibrated-layout checks: all 17 recorded final positions/rotations and export provenance, original/already-baked prefab matching, discovery order and incompatible topology guards.
+PASS 127 approved design/count, additional recipe costs, utility exclusion, source isolation and native/editor transform equivalence checks.
+PASS 1714 approved 256-rock pose, one-per-item fill, 360-capacity deposit, overflow/withdrawal boundary and layout isolation assertions.
+PASS 15201 small-rock Kelvin rules: resource/order isolation, collision-free type allocation, native carry aliases, every partial-delivery capacity and notebook ownership guard.
+PASS 14 production Kelvin owner/task regressions: controller aliases, actual command switching, stale cache isolation, independent actors and world reset.

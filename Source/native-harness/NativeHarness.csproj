@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net6.0</TargetFramework><OutputType>Exe</OutputType><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../src/Core/*.cs" Link="Core/%(Filename)%(Extension)" />
+    <Compile Include="../src/SmallRockConstruction.cs" Link="Production/SmallRockConstruction.cs" />
+    <Compile Include="../src/DesignerPath.cs" Link="Production/DesignerPath.cs" />
+    <Compile Include="../src/RockSocketBinding.cs" Link="Production/RockSocketBinding.cs" />
+    <Compile Include="../src/SmallRockQuota.cs" Link="Production/SmallRockQuota.cs" />
+    <Compile Include="../src/SmallRockPileCounts.cs" Link="Production/SmallRockPileCounts.cs" />
+    <Compile Include="../src/SmallRockPileSync.cs" Link="Production/SmallRockPileSync.cs" />
+    <Compile Include="../src/SmallRockCountReadout.cs" Link="Production/SmallRockCountReadout.cs" />
+    <Compile Include="../src/KelvinNotebookOrders.cs" Link="Production/KelvinNotebookOrders.cs" />
+    <Compile Include="../src/KelvinSmallRockSource.cs" Link="Production/KelvinSmallRockSource.cs" />
+    <Compile Include="../src/KelvinRockPickup.cs" Link="Production/KelvinRockPickup.cs" />
+    <Compile Include="../src/KelvinRockTarget.cs" Link="Production/KelvinRockTarget.cs" />
+    <Compile Include="../src/KelvinRockSources.cs" Link="Production/KelvinRockSources.cs" />
+    <Compile Include="../src/KelvinSmallRockDiscovery.cs" Link="Production/KelvinSmallRockDiscovery.cs" />
+    <Compile Include="../src/KelvinSmallRockSearch.cs" Link="Production/KelvinSmallRockSearch.cs" />
+    <Compile Include="../src/Config.cs" Link="Production/Config.cs" />
+    <Compile Include="../src/StorageTransforms.cs" Link="Production/StorageTransforms.cs" />
+    <Compile Include="../src/ApprovedSmallRockSockets.cs" Link="Production/ApprovedSmallRockSockets.cs" />
+    <EmbeddedResource Include="../src/Assets/SmallRockStorageLayout.json" LogicalName="SkullStorage.ApprovedSmallRockSockets.json" />
+  </ItemGroup>
+</Project>

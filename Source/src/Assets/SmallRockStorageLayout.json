@@ -1,0 +1,5541 @@
+{
+  "SchemaVersion": 1,
+  "RecipeId": 817220,
+  "ItemId": 476,
+  "EditorVersion": "0.3.0",
+  "TemplateSignature": "68de927db0f1f01f7b0232b710f5bc0f9da1d8851cfba89f5adc87659db715af",
+  "ExportedUtc": "2026-11-14T06:17:15.0751515Z",
+  "Coordinates": "Offsets in the original socket parent\u0027s local metres; rotation = original local quaternion * Unity Euler offset degrees; scale multiplies original local scale. Every added socket adds one inventory space. No inventory contents are stored in this file.",
+  "Sources": [
+    {
+      "Key": "001:RockLayoutGroup|0|001:RockLayoutGroup/000:RockLayoutItem",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/000:RockLayoutItem",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 0,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0,
+        "Y": 0.3054,
+        "Z": 0
+      },
+      "OriginalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|1|001:RockLayoutGroup/001:RockLayoutItem (1)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/001:RockLayoutItem (1)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 1,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.3602,
+        "Y": 0.328,
+        "Z": -0.0107
+      },
+      "OriginalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|2|001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 2,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.292,
+        "Y": 0.335,
+        "Z": 0
+      },
+      "OriginalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|3|001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 3,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.3529,
+        "Y": 0.4793,
+        "Z": -0.0901
+      },
+      "OriginalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|4|001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 4,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.021,
+        "Y": 0.515,
+        "Z": 0.0529
+      },
+      "OriginalRotation": {
+        "X": -0,
+        "Y": -0,
+        "Z": 0.16576181,
+        "W": 0.9861658
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|5|001:RockLayoutGroup/005:RockLayoutItem (5)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/005:RockLayoutItem (5)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 5,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.2892,
+        "Y": 0.515,
+        "Z": -0.0419
+      },
+      "OriginalRotation": {
+        "X": -0.40646935,
+        "Y": 0.4828785,
+        "Z": 0.20763335,
+        "W": 0.7473282
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|6|001:RockLayoutGroup/006:RockLayoutItem (6)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/006:RockLayoutItem (6)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 6,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.21350777,
+        "Y": 0.708,
+        "Z": -0.2282854
+      },
+      "OriginalRotation": {
+        "X": -0.05602951,
+        "Y": 0.69013953,
+        "Z": 0.28495574,
+        "W": -0.6628487
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|7|001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 7,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.2782,
+        "Y": 0.6587,
+        "Z": 0.1388
+      },
+      "OriginalRotation": {
+        "X": 0.30119646,
+        "Y": 0.083100766,
+        "Z": 0.19882256,
+        "W": -0.9288943
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|8|001:RockLayoutGroup/008:RockLayoutItem (8)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/008:RockLayoutItem (8)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 8,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.093,
+        "Y": 0.71,
+        "Z": 0.1388
+      },
+      "OriginalRotation": {
+        "X": -0.029972376,
+        "Y": 0.7493241,
+        "Z": 0.21772408,
+        "W": -0.62466896
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|9|001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 9,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.283,
+        "Y": 0.71,
+        "Z": -0.185
+      },
+      "OriginalRotation": {
+        "X": -0.014553478,
+        "Y": 0.96508396,
+        "Z": -0.04682282,
+        "W": -0.25731063
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|10|001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 10,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.397,
+        "Y": 0.71,
+        "Z": 0.132
+      },
+      "OriginalRotation": {
+        "X": -0.22511856,
+        "Y": 0.7258222,
+        "Z": 0.38774893,
+        "W": 0.52168435
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 11,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.059,
+        "Y": 0.8878,
+        "Z": 0.13047495
+      },
+      "OriginalRotation": {
+        "X": 0.11087184,
+        "Y": 0.9813353,
+        "Z": 0.0020765532,
+        "W": -0.15711214
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 12,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.356,
+        "Y": 0.7947,
+        "Z": -0.077
+      },
+      "OriginalRotation": {
+        "X": 0.33507544,
+        "Y": 0.89054066,
+        "Z": 0.18829903,
+        "W": -0.24332121
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 13,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.181,
+        "Y": 0.9256,
+        "Z": -0.158
+      },
+      "OriginalRotation": {
+        "X": 0.195087,
+        "Y": -0.5319897,
+        "Z": 0.087341554,
+        "W": -0.8193286
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 14,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.3285,
+        "Y": 0.8794,
+        "Z": -0.2571
+      },
+      "OriginalRotation": {
+        "X": 0.16743909,
+        "Y": -0.9723176,
+        "Z": -0.13285951,
+        "W": 0.094398744
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 15,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": -0.345,
+        "Y": 0.889,
+        "Z": 0.28
+      },
+      "OriginalRotation": {
+        "X": 0.4386138,
+        "Y": -0.40809944,
+        "Z": 0.0074942205,
+        "W": 0.8006352
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "GroupKey": "001:RockLayoutGroup",
+      "SlotPath": "001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "ParentPath": "001:RockLayoutGroup",
+      "NativeIndex": 16,
+      "OriginalCapacity": 17,
+      "OriginalPosition": {
+        "X": 0.295,
+        "Y": 0.889,
+        "Z": 0.22
+      },
+      "OriginalRotation": {
+        "X": 0.14295593,
+        "Y": -0.15164159,
+        "Z": -0.2589197,
+        "W": 0.94314843
+      },
+      "OriginalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    }
+  ],
+  "Sockets": [
+    {
+      "Id": "original-0",
+      "SourceKey": "001:RockLayoutGroup|0|001:RockLayoutGroup/000:RockLayoutItem",
+      "Name": "Socket 1",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.060000002,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-1",
+      "SourceKey": "001:RockLayoutGroup|1|001:RockLayoutGroup/001:RockLayoutItem (1)",
+      "Name": "Socket 2",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.12,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-2",
+      "SourceKey": "001:RockLayoutGroup|2|001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "Name": "Socket 3",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.1,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-3",
+      "SourceKey": "001:RockLayoutGroup|3|001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "Name": "Socket 4",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.27,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-4",
+      "SourceKey": "001:RockLayoutGroup|4|001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "Name": "Socket 5",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.31,
+        "Z": -0.11
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-5",
+      "SourceKey": "001:RockLayoutGroup|5|001:RockLayoutGroup/005:RockLayoutItem (5)",
+      "Name": "Socket 6",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.36,
+        "Z": 0
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-6",
+      "SourceKey": "001:RockLayoutGroup|6|001:RockLayoutGroup/006:RockLayoutItem (6)",
+      "Name": "Socket 7",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.51,
+        "Z": 0.17
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-7",
+      "SourceKey": "001:RockLayoutGroup|7|001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "Name": "Socket 8",
+      "PositionOffset": {
+        "X": -0.07,
+        "Y": -0.45000002,
+        "Z": -0.15
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-8",
+      "SourceKey": "001:RockLayoutGroup|8|001:RockLayoutGroup/008:RockLayoutItem (8)",
+      "Name": "Socket 9",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.52,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-9",
+      "SourceKey": "001:RockLayoutGroup|9|001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "Name": "Socket 10",
+      "PositionOffset": {
+        "X": 0.05,
+        "Y": -0.55,
+        "Z": 0.14
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-10",
+      "SourceKey": "001:RockLayoutGroup|10|001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "Name": "Socket 11",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": -0.54,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-11",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": -0.67,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-12",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13",
+      "PositionOffset": {
+        "X": -0.11,
+        "Y": -0.59,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-13",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14",
+      "PositionOffset": {
+        "X": -0.07,
+        "Y": -0.73,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-14",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.71,
+        "Z": 0.2
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-15",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16",
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": -0.69,
+        "Z": -0.36
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "original-16",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17",
+      "PositionOffset": {
+        "X": -0.26,
+        "Y": -0.69,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4b3e45c9a6dd42ec843607ac690c4c20",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy",
+      "PositionOffset": {
+        "X": -0.13,
+        "Y": -0.69,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "2cbf166f2fa0425da64074f41e18ecd7",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.69,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "cf884b4bdf0e4685af64ffbebc65d410",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy",
+      "PositionOffset": {
+        "X": -0.35,
+        "Y": -0.66,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e856b812ea364e1ca13888bba157d157",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.43,
+        "Y": -0.71,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 87,
+        "Z": 17
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c835e807b0ab44258ccb97569b5fa911",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.59,
+        "Y": -0.7,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 87,
+        "Z": 17
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "dcfa2d81aa7b43eeb41f0bdc11435714",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.5,
+        "Y": -0.72,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 186,
+        "Z": 1
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "977e5da73d7844a6a53c6eac6caacf63",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.69,
+        "Y": -0.72,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 186,
+        "Z": 1
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "d87addeb1071485b839eafb8789ed0fb",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.18,
+        "Y": -0.67,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 176,
+        "Z": 1
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "60673dacfd8048b1b7752c44559ffd96",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.48,
+        "Y": -0.67,
+        "Z": -0.29
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 176,
+        "Z": 1
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "78f538f54a8f49dcb980b88002924de9",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.25,
+        "Y": -0.67,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 176,
+        "Z": 1
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b567d3537e9247e3b24062eb6435885c",
+      "SourceKey": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Name": "Socket 17 copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.47,
+        "Y": -0.66,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 1,
+        "Z": 1
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "13eba2bceb9b448ea44b5d57bd35da3d",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy",
+      "PositionOffset": {
+        "X": 0.37,
+        "Y": -0.65,
+        "Z": -0.36
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "17fdcbc5de9742d393f240c7b3d7b395",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.66,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "af9e663182b84e398ef3b4435529f43c",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy",
+      "PositionOffset": {
+        "X": 0.07,
+        "Y": -0.67,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8c8c9e06614b4483ab53172cf8d588fb",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.46,
+        "Y": -0.67,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "66faac455cab4fae976faac6cddf41dc",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.51,
+        "Y": -0.67,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "35a2e286d1db4a73abef09d6536a03f3",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.3,
+        "Y": -0.63,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "817b39787f2a401da659dcd897f64957",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.44,
+        "Y": -0.64,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 51
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7ae54fe8028046c69ca72042887bcedd",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.5,
+        "Y": -0.68,
+        "Z": -0.35
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 51
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "22c051de353b42d197663ef9ef1b38ec",
+      "SourceKey": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Name": "Socket 16 copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.58,
+        "Y": -0.64,
+        "Z": -0.35
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 181,
+        "Z": 51
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c13ba59bf6894490ac34e924d3e4bba1",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy",
+      "PositionOffset": {
+        "X": 0.44,
+        "Y": -0.63,
+        "Z": 0.22
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "02ea2654453542c48f146edb44667d3a",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.68,
+        "Z": 0.24
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "dcce00c6edc646cea805eb361b27b1f1",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.64,
+        "Z": 0.24
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c8466fd918dc47178b91a39335de6b0c",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.38,
+        "Y": -0.61,
+        "Z": 0.24
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c532fb4a2c624a6ca8041d6e82569545",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": -0.63,
+        "Z": 0.24
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "45263b12175e475aaa5110c9b73b95e7",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.1,
+        "Y": -0.65,
+        "Z": 0.24
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e9096dd6e7f64db287ba7a53603f8893",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.02,
+        "Y": -0.7,
+        "Z": 0.19
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a02ec77bba5e439790e5ecb5ea9e2bf3",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.09,
+        "Y": -0.7,
+        "Z": 0.19
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ff8a18689dbc4200b4817d3cd72bfd2b",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.27,
+        "Y": -0.69,
+        "Z": 0.19
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7b7163feeaa64ec7bef2dfc2bb3fbef0",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.66,
+        "Z": 0.19
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "33ec641f0c8543a9abe80bdfc0ed14bf",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.25,
+        "Y": -0.63,
+        "Z": 0.27
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "48d040646e57460dab7d9a451ef53c01",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.17,
+        "Y": -0.66,
+        "Z": 0.21
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "1d031ee6be4940bc9c717cf263f80ae2",
+      "SourceKey": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Name": "Socket 15 copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.48,
+        "Y": -0.64,
+        "Z": 0.21
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4db0d236b2904f578fea73b83969a7d8",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy",
+      "PositionOffset": {
+        "X": -0.1,
+        "Y": -0.65,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "78da3a2999f942d3a47c8a1f7b8c1a0e",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy",
+      "PositionOffset": {
+        "X": 0.08,
+        "Y": -0.69,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "db712a0d4e9344cb9da1836985954400",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy",
+      "PositionOffset": {
+        "X": 0.02,
+        "Y": -0.68,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6e2ad31ddf1d462eb3f4a67e0f57f394",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.21,
+        "Y": -0.66,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5a088a1b9d074824a79f2087a6bbee2d",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.47,
+        "Y": -0.66,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ecc54b48d0a54ff1ac1bc38378f05764",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.42,
+        "Y": -0.7,
+        "Z": 0.08
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "34b810d4e3864d4d9f5041cb0cd09a5f",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.33,
+        "Y": -0.69,
+        "Z": 0.08
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "222976b8b97a44ecb25fda76889e8d0c",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.19,
+        "Y": -0.67,
+        "Z": 0.08
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b44c4b25515d481abd23f650b1fa40d3",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.28,
+        "Y": -0.69,
+        "Z": 0.08
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "90ab10b03cd544dda9ce616a4924a19d",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.43,
+        "Y": -0.68,
+        "Z": 0.17
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a3ba9fef4bfa4a989632a4abfc4a4c9a",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.32,
+        "Y": -0.68,
+        "Z": 0.18
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e83adfae945a49a7ae438f9416d7a472",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.32,
+        "Y": -0.68,
+        "Z": 0.12
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "59368b18541f4997b8c59520c2f2d52c",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.39,
+        "Y": -0.69,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "X": 180,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "764b2f0e00224d59a5d6d9fa95330598",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.3,
+        "Y": -0.69,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "X": 180,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "28a1795bb5554bbd94abe312d3e44e41",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.36,
+        "Y": -0.67,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "X": 4,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "1c3def76e9544808a5d48e54b442abf8",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.52,
+        "Y": -0.67,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "X": 4,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8b7a8bc4becf4bf2be49dc7dacfbd8ed",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.46,
+        "Y": -0.67,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "X": 4,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "99e2a0f759974318ab95525c8897f097",
+      "SourceKey": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Name": "Socket 14 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.57,
+        "Y": -0.71000004,
+        "Z": 0.05
+      },
+      "RotationOffset": {
+        "X": 4,
+        "Y": 51,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f424f6ac5853469cac36784d1c744eac",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy",
+      "PositionOffset": {
+        "X": -0.45,
+        "Y": -0.53,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6c541acb8d954c0b99e4d06405d8c64d",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy",
+      "PositionOffset": {
+        "X": -0.58,
+        "Y": -0.53,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "507a924307c14accbbd468eee71a2b74",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy",
+      "PositionOffset": {
+        "X": -0.73,
+        "Y": -0.53,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7140950255f845c7b2d0c40c0d2e449f",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.79,
+        "Y": -0.53,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a0990e9577ee46a6aca3fb8b87756990",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.69,
+        "Y": -0.53,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "da6e3b5142644e10a80294cae64a65c2",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.76,
+        "Y": -0.53,
+        "Z": 0.02
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a4a6bfd8133f4fcbad9d8f50b5a35366",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.56,
+        "Y": -0.53,
+        "Z": 0.1
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "eeadf03e2a80486cac735443d6eae9a4",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.6,
+        "Y": -0.52,
+        "Z": 0.04
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "40d052c606134f80ab72a23efa50a664",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.57,
+        "Y": -0.5,
+        "Z": 0.04
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "dabb1f460fa540ee8510f1b163abe588",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.35,
+        "Y": -0.51,
+        "Z": 0.04
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "01605c46209c420597b099b8d3351f23",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.2,
+        "Y": -0.55,
+        "Z": -0.03
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b848a0f932c849feb00f58e7f8a0daa1",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.28,
+        "Y": -0.55,
+        "Z": -0.03
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "22513108dc0549639c4f49e32af40925",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.36,
+        "Y": -0.52,
+        "Z": -0.04
+      },
+      "RotationOffset": {
+        "X": 181,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "35147c7c6cb943d89c7178e6a630fb93",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.45,
+        "Y": -0.52,
+        "Z": -0.04
+      },
+      "RotationOffset": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5030386309274a94baaf792d180c61c8",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.07,
+        "Y": -0.55,
+        "Z": -0.01
+      },
+      "RotationOffset": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "76d6349089244c5ab57510d51d06a93b",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.12,
+        "Y": -0.55,
+        "Z": 0.09
+      },
+      "RotationOffset": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "00c5543f6b8f4fa784c4bb9c307779c0",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.2,
+        "Y": -0.55,
+        "Z": 0.09
+      },
+      "RotationOffset": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "765118c7133448cf961c71a1dc229f0b",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.27,
+        "Y": -0.52,
+        "Z": 0.11
+      },
+      "RotationOffset": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b1d1c1fca0594dc0a622f653c81084d9",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.37,
+        "Y": -0.52,
+        "Z": 0.11
+      },
+      "RotationOffset": {
+        "X": 1,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f577a5ef2c0641f2aa2e6c753b38d689",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.49,
+        "Y": -0.52,
+        "Z": 0.11
+      },
+      "RotationOffset": {
+        "X": 91,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f8566a54d3dd421586517e6661cca742",
+      "SourceKey": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Name": "Socket 13 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.65999997,
+        "Y": -0.52,
+        "Z": 0.11
+      },
+      "RotationOffset": {
+        "X": 91,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8d717494333c4185a60d70738b1447af",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": -0.61,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b42ff7267b8342e3a68d31c5fddeab2a",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": -0.57,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ae71b431fdd74c33acfe283db57b5e80",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy",
+      "PositionOffset": {
+        "X": -0.08,
+        "Y": -0.59,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "963169077c344325b5f1ebabaf9788b6",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.29,
+        "Y": -0.62,
+        "Z": -0.23
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a4b73098d792475b933386df4a673d12",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.38,
+        "Y": -0.69,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "2c32b6fda69f4fefa6ddf973d80a4cfb",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.38,
+        "Y": -0.66,
+        "Z": -0.19
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "bcb43361bd6147e08102959615ddc745",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.42,
+        "Y": -0.69,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ecda9fbe48aa43f0878fbd28ede1ec1d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.47,
+        "Y": -0.69,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 29,
+        "Y": 9,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7c7afa7e159b49338deac6867498df87",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": -0.66,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 81,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "2f61b738bd024dd8bc184fc0ebebe396",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.44,
+        "Y": -0.67,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 81,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "93d8e683d84d40b5a09a19b106a05eb1",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.37,
+        "Y": -0.64,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 81,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "9c44cb9b7f844c40a6390c61e7b6ba08",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.32,
+        "Y": -0.64,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "85eeb584027e4a6e95e7db73a4b8a78a",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.21,
+        "Y": -0.63,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6bbe68100d19403f8754145ee554beda",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.1,
+        "Y": -0.6,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f8787d146fbd41d8825b597970d15276",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.02,
+        "Y": -0.6,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "3049911bd6a44b11a3bb1c05cbcc3e8e",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.2,
+        "Y": -0.61,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "471ccbd12d8041c389bce384978a907c",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.09,
+        "Y": -0.62,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "9f4ee8a4c6844afe83884f41375bf8b7",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.17,
+        "Y": -0.62,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e80227727ece4f69b01855ba7fd9bf15",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": -0.62,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e3671bf832334902a5e3d54a611bbd6d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.29,
+        "Y": -0.6,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "3a2e70144aa940ff812b16e4526a232c",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.29,
+        "Y": -0.61,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "575a6bee088d443685c104131d00958b",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.61,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f13f35ffb1f44ef8aa93a78b4d0f8100",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.17,
+        "Y": -0.6,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "aace71a802e741d294036c1581289ab2",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.08,
+        "Y": -0.6,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7ea965ed850043b6aad7c07aba6380b5",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.02,
+        "Y": -0.6,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f5cc03f44824430ea48b20b884c18813",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.14,
+        "Y": -0.6,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "40cc88826ef8428db4f546267f8b6b8f",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.11,
+        "Y": -0.59,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c195549ac5824695b4972a805cf43604",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.04,
+        "Y": -0.61,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ab8c88d54ece4d35b22573413efd7189",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.61,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b15780232de542f59a37c62f2bb233bd",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.05,
+        "Y": -0.58,
+        "Z": -0.1
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "d144e0964dc2489e878a01508a0d72ac",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.09,
+        "Y": -0.58,
+        "Z": -0.1
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7e8aace43e91485eb0900b8be4c1ab6a",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.09,
+        "Y": -0.6,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "06ec866a33a64ffd87ce8c175d8ef215",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.2,
+        "Y": -0.6,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "15926bd43c53496186f845f1130a8c23",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.15,
+        "Y": -0.6,
+        "Z": -0.19999999
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 181,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "1d9956437d0d45408f2597de8d4ad5e2",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.04,
+        "Y": -0.57,
+        "Z": -0.14
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e1be051ae65c4c40933a64a617dd00ae",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.04,
+        "Y": -0.58,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b6b978c5c0364082ac7ac82ef3d4c5ae",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.13,
+        "Y": -0.57,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "0d71383ef4be4fc49d1d05e7e7398826",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.19,
+        "Y": -0.57,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 131,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5aeddb98e20e4a769ff13be28823f1c9",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.28,
+        "Y": -0.57,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 191,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4589799ba1ee49b0aebd94d254e97a51",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.33,
+        "Y": -0.58,
+        "Z": -0.23
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 191,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5d5f7b1521304802bc0664b4656e9a45",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.3,
+        "Y": -0.6,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 191,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "478e53ace24048e68a94092f66a5fc50",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.21,
+        "Y": -0.61,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 191,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "da8aa705a7b8441eb446fd442e0a76c7",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.1,
+        "Y": -0.58,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 191,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8fe66ae5846e4cd7957ad31421d50129",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.07,
+        "Y": -0.55,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 191,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "fc0a173f35d145b291d0622b30b0aec2",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.26,
+        "Y": -0.57,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f9b06b6cb8424c6abe84f87214cb9f78",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.19,
+        "Y": -0.57,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "426ec889c0344075b19e5371195d24a6",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.57,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ed27ef6e4ce043a78ccd169dd373e546",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.31,
+        "Y": -0.62,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "73c467a0485f4009b16be7fe85070d3f",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": -0.61,
+        "Z": -0.21
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e6a3818301fe48c39f57d3b5ff0c7118",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.34,
+        "Y": -0.6,
+        "Z": -0.23
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "16f00bf221d74703851057b59543c883",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.39,
+        "Y": -0.64,
+        "Z": -0.23
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "de5652bac01445b294d7b6d81c849725",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.34,
+        "Y": -0.62,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "40f9a3e2e97441e19c576c788d898327",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.4,
+        "Y": -0.64,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7b00246c405740e0bda1ed94bedd7641",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.28,
+        "Y": -0.61,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "0b16a489c8b041c49d608b033d59c56a",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.21,
+        "Y": -0.6,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a3703060af324653999b41a99e921383",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.12,
+        "Y": -0.58,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "3e4b335756834d79a990d2740322a3c3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.08,
+        "Y": -0.61,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "0915b886d5e44f7e89884991793b5b04",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.13,
+        "Y": -0.6,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8550a3c4e56e42c7ac87fee881dec4a3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.59,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 231,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "13d0475bdbe04c8dad248c5b39f61969",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.57,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "2eb7230a2a604d9d8efc72ef1ed7ce98",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.17,
+        "Y": -0.59,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "03049b1381c34bee9db5379b19f1b872",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.21,
+        "Y": -0.59,
+        "Z": -0.1
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "905009d6f47742068f8859f5682cc3b2",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.26,
+        "Y": -0.6,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f665e6a401ac486d9b558493d3e186c9",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.23,
+        "Y": -0.57,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ec405b494a5949e6931444c8351c4018",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.31,
+        "Y": -0.57,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "fb0e217fa5cd4dc6be4420d66916f8d7",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.11,
+        "Y": -0.54,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "9049bffd20ae45c9a78669243445f840",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.09,
+        "Y": -0.55,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 302,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "3eb7c9befab640779caad4e1bc574bc7",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.06,
+        "Y": -0.55,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 11,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5a7e0e65e5d240be9eeb51c7d329b245",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.55,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 35,
+        "Y": 11,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8b726a5e40ad45c4ac86bf877f2ffeac",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.14,
+        "Y": -0.58,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 61,
+        "Y": 11,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5c1c5e9cae424a858fff43fe9da68d9b",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": -0.6,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a0c8fa38e1d64aa2b4819282b010595d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.21,
+        "Y": -0.6,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ac87b2115bec48109d044359a34a71ce",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.26,
+        "Y": -0.59,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c7afe94fd45e4776a11165d0aea2c00d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.08,
+        "Y": -0.56,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "2f189aee1b584acebfc238727d38b7e1",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.15,
+        "Y": -0.58,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "db1a7d6570b9472a94e4ecae8c4fee1d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.09,
+        "Y": -0.55,
+        "Z": -0.08
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a2e298be50e34244bb20f4015276b137",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.14,
+        "Y": -0.56,
+        "Z": -0.09
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "0fe1ee78a4cc455a9706406edc56935a",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.2,
+        "Y": -0.57,
+        "Z": -0.09
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 74,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "39ad0fe07e904e17a1a4cc24aca6b879",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.04,
+        "Y": -0.55,
+        "Z": -0.09
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "81a875a7c5694c19b8a87dd91fa26c3d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.06,
+        "Y": -0.55,
+        "Z": -0.09
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "62409f809d454b6cb825cf19ccfa96e2",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0,
+        "Y": -0.53,
+        "Z": -0.09
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "60e1f80b3641420eb1d042a34d86d37b",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.02,
+        "Y": -0.53,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f564e4a5d1ba41ec80e8349a518ee310",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.09,
+        "Y": -0.54,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "490deb29ea1c4e628bcf3ec812182a3b",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.19,
+        "Y": -0.57,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "d95fad02afb547ea884f1e64055fd351",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.27,
+        "Y": -0.57,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c3cab21060024661a312a292fde389e6",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": -0.53,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "1ad9ca4cc5e1406abaaf95c59e91d64c",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.17,
+        "Y": -0.54,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8cd9c21acb714e95949563a5da226185",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.26,
+        "Y": -0.59,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "fa5706ff6b2a4818b88b52311e394d9d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.21,
+        "Y": -0.58,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7a1cdff9d9b64d438f266021da0f81d7",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.37,
+        "Y": -0.58,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e0ddc2596d0f4eb08aa2e7486f8a8f4b",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.3,
+        "Y": -0.58,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f45a8ee03643494091d61b36e6a67b65",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.14,
+        "Y": -0.58,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "9576a624e8ee4ae980724b730a3b6013",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.19,
+        "Y": -0.55,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "bce1be126cb0456ea1092ae4004a9ab4",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.12,
+        "Y": -0.55,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b4d07440f3e0402cabbcd34e0bac3504",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.06,
+        "Y": -0.55,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e1123f17d4cf4bc2a467645c89e469de",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.12,
+        "Y": -0.55,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 121,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "94d9daf44d764d3cb6045cd1750f08cd",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.2,
+        "Y": -0.55,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 184,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "16f0e3dbbb59485a8766ed6b2502c9f4",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.25,
+        "Y": -0.55,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 184,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7d0d60a509c54e14892dc9fe03188635",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": -0.53,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 184,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b2b16c60606e45f4ae58b1f94f803509",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.09,
+        "Y": -0.53,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 184,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "3f88257ab27d4fa2b3c757efa48014b3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.05,
+        "Y": -0.51,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 184,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "d8510447cd1b4d44a435aa84d6c12ac4",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.51,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 184,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4f8f3ab907c94036949c2ccbca1da5bf",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.07,
+        "Y": -0.51,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "51061c0c90f0440cb36bf6d0ab0256be",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.04,
+        "Y": -0.51,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "628c236952c44060aed25a60439d480c",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": -0.51,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "96a8f02e2c884af3ab02e4955f75c9aa",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.11,
+        "Y": -0.53,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "ddd852b74057417c9555ecae0e69be4e",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.22,
+        "Y": -0.55,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "95d3b16ab0c8409391e857a2f1c9b681",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.17,
+        "Y": -0.55,
+        "Z": -0.15
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6233e0be720d41f19304af738815d975",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.1,
+        "Y": -0.51,
+        "Z": -0.15
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 251,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6a6fc491ce634571a3950f8261afeaa6",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.08,
+        "Y": -0.5,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7e79ed76315e4f71bc9237308e6c53f5",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.15,
+        "Y": -0.5,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "85cf7dd8dadc46bbb6af7c1eca78310f",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.02,
+        "Y": -0.5,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "3e65601447b442b6ab189abb1243e9f5",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.1,
+        "Y": -0.5,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b20a83b73ecb4ebd8df531b5ef849277",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.16,
+        "Y": -0.5,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "399fc387536d4049b7a0cd6dacc8b8be",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.23,
+        "Y": -0.52,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4ca86b8c725e4a199cde9f1d730548bc",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.04,
+        "Y": -0.49,
+        "Z": -0.22
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4e6d298127f34d6c8e9c08b897dbed79",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.02,
+        "Y": -0.49,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a97e103728b44a2a9bfa7df61c68c725",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.03,
+        "Y": -0.49,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "93ed2ec2e28e4bc482c4f83dbdfa9d23",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.09,
+        "Y": -0.48,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "cad79bde5f334744916078e518ac2b4f",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.16,
+        "Y": -0.5,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e5d1cc9764c34ad3967e185520d1e798",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.11,
+        "Y": -0.5,
+        "Z": -0.19
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8fc79ec855a042d5bb7f35716437f88c",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.06,
+        "Y": -0.47,
+        "Z": -0.19
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "612b400ae2fe43bf8a44e8d1f07c9edf",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.48,
+        "Z": -0.19
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "0019bdabd47849cda2f869a24388673c",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.03,
+        "Y": -0.53,
+        "Z": -0.27
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5f6b73515472452689acad6424064e9d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.14,
+        "Y": -0.53,
+        "Z": -0.27
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "82e9e70ebfc34ac9a34c5350942af722",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.14,
+        "Y": -0.56,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "83c7003976884e5fad0bfa3be9e7d5b3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.57,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "222ad02d84d741e8ae541456c2644464",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.57,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "67dabab9b7ee4db2a1c7e5417eb267de",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.13,
+        "Y": -0.57,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c7bd2b24d1994540afb02dfcda8a7020",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.11,
+        "Y": -0.53,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a560417cbb02490a9e3ce69695521428",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.13,
+        "Y": -0.53,
+        "Z": -0.2
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "56784890841c4891a7b99de721405763",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.13,
+        "Y": -0.56,
+        "Z": -0.11
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "31d0579119854a95a5db5f26f84ad7b4",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.08,
+        "Y": -0.53,
+        "Z": -0.11
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 301,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "7b2464b8b8c54cf99e3cd3a03fad41d5",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.56,
+        "Z": -0.11
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6ae3033ca04547a99dbea34cfda62922",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.18,
+        "Y": -0.54,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4682fec4f312453cafab89f2ae7c3b52",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.26,
+        "Y": -0.54,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a4e4fd8df0cc4b81a489614a98884084",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.33,
+        "Y": -0.58,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a90ae00d20f54d068efe72f73f625666",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.38,
+        "Y": -0.61,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "dffb435258d54ae6ac942f0b64d4dded",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.44,
+        "Y": -0.67,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "daa339c9975e460c8fe06fa98945194d",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.43,
+        "Y": -0.63,
+        "Z": -0.18
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a806befcea75411584ca7759ed700691",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.36,
+        "Y": -0.59,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "109783d6dac1469abfdc5c377339a129",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.26,
+        "Y": -0.58,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6cafc6af3ee24d0787930a840e789c06",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.32,
+        "Y": -0.58,
+        "Z": -0.13
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "1ddc4582e5704a7294da49dd49385ecf",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.32,
+        "Y": -0.58,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8f043b9e1cca40df810bdb77ac7a41cb",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.27,
+        "Y": -0.58,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "09262fb60156487d96c8336c231c28c5",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.29,
+        "Y": -0.57,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "2c22395ff92f41f3b4994b035d91b178",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.37,
+        "Y": -0.6,
+        "Z": -0.23
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "cc98aa3ee8df43beb0198da3838e0503",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.28,
+        "Y": -0.54,
+        "Z": -0.23
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "641143f4bd954f3abf44766111d15454",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.52,
+        "Z": -0.26
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4e8fd4d1208a4547b738f8514c22b935",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.14,
+        "Y": -0.51,
+        "Z": -0.28
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8048ad7250604d2db88bb89253a24ab3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.15,
+        "Y": -0.51,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "84642b07df5a42d9845fc6b49a25ad38",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.15,
+        "Y": -0.48,
+        "Z": -0.16
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "e6c1a40c11e94155a14ae89993fa84f3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.15,
+        "Y": -0.54,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "571b3cb64b2c46cbad89cfbc465618f9",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.22,
+        "Y": -0.54,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c358bb288a59435e996325619a9b7e92",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.07,
+        "Y": -0.51,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "b7f665f9ad2f4c74ad787f32a0a87f97",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": 0.01,
+        "Y": -0.51,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "079c37127dc6463ebd1bfbf6b612b2c1",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.05,
+        "Y": -0.53,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "6ba7388254be4e40b3de823df607d9ee",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.12,
+        "Y": -0.53,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "65db61d78b8b4db3aaa437996ceecb72",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.18,
+        "Y": -0.55,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "5737ae679b784405ab87d1dc20977989",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.17,
+        "Y": -0.52,
+        "Z": -0.12
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "f640de28cf88481ba6aa67b1716f240b",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.21,
+        "Y": -0.55,
+        "Z": -0.17
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "0bb062fd7f9749d5b74ea1c7fc0b6453",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.24,
+        "Y": -0.56,
+        "Z": -0.21
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "c352d56949ff489c9c4db87cd236bdb3",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.31,
+        "Y": -0.56,
+        "Z": -0.21
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "4686c62ac6e2447eb74dbb9a2d6c4aef",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.28,
+        "Y": -0.58,
+        "Z": -0.09
+      },
+      "RotationOffset": {
+        "X": -1,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "8aadbd0bffe449a4b1077331669d7af2",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.24,
+        "Y": -0.58,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a10e9f291e1c4c93af56b35b12213f08",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.23,
+        "Y": -0.55,
+        "Z": -0.07
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    },
+    {
+      "Id": "a67c5b75c7464616909f886ea6463a9f",
+      "SourceKey": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Name": "Socket 12 copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy copy",
+      "PositionOffset": {
+        "X": -0.26,
+        "Y": -0.56,
+        "Z": -0.25
+      },
+      "RotationOffset": {
+        "X": 0,
+        "Y": 21,
+        "Z": 6
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      }
+    }
+  ]
+}

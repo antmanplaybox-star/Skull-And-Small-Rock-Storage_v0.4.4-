@@ -1,0 +1,1276 @@
+{
+  "SchemaVersion": 1,
+  "RecipeId": 814220,
+  "ItemId": 430,
+  "EditorVersion": "0.1.3",
+  "TemplateSignature": "33d14f1b45701d7f97b3f9db3ca83401cc43613b35282eba91bd980ae8b1121a",
+  "ExportedUtc": "2026-11-14T01:20:47.7924708Z",
+  "Coordinates": "Position offsets: metres in each native socket parent\u0027s local axes. Rotation: original local quaternion multiplied by Euler XYZ offset in degrees. Holder poses are relative to the holder root.",
+  "Sockets": [
+    {
+      "Key": "001:RockLayoutGroup|0|001:RockLayoutGroup/000:RockLayoutItem",
+      "Number": 1,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 0,
+      "SlotPath": "001:RockLayoutGroup/000:RockLayoutItem",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0,
+        "Y": 0.3054,
+        "Z": 0
+      },
+      "OriginalLocalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalLocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0,
+        "Y": 0.3054,
+        "Z": 0
+      },
+      "OriginalHolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|1|001:RockLayoutGroup/001:RockLayoutItem (1)",
+      "Number": 2,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 1,
+      "SlotPath": "001:RockLayoutGroup/001:RockLayoutItem (1)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.3602,
+        "Y": 0.328,
+        "Z": -0.0107
+      },
+      "OriginalLocalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalLocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.3602,
+        "Y": 0.328,
+        "Z": -0.0107
+      },
+      "OriginalHolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|2|001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "Number": 3,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 2,
+      "SlotPath": "001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.292,
+        "Y": 0.335,
+        "Z": 0
+      },
+      "OriginalLocalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalLocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.292,
+        "Y": 0.335,
+        "Z": 0
+      },
+      "OriginalHolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|3|001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "Number": 4,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 3,
+      "SlotPath": "001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.3529,
+        "Y": 0.4793,
+        "Z": -0.0901
+      },
+      "OriginalLocalRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      },
+      "OriginalLocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.3529,
+        "Y": 0.4793,
+        "Z": -0.0901
+      },
+      "OriginalHolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0,
+        "W": 1
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|4|001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "Number": 5,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 4,
+      "SlotPath": "001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.021,
+        "Y": 0.515,
+        "Z": 0.0529
+      },
+      "OriginalLocalRotation": {
+        "X": -0,
+        "Y": -0,
+        "Z": 0.16576181,
+        "W": 0.9861658
+      },
+      "OriginalLocalEuler": {
+        "X": -0,
+        "Y": -0,
+        "Z": 19.082983
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.021,
+        "Y": 0.515,
+        "Z": 0.0529
+      },
+      "OriginalHolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0.16576181,
+        "W": 0.9861658
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|5|001:RockLayoutGroup/005:RockLayoutItem (5)",
+      "Number": 6,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 5,
+      "SlotPath": "001:RockLayoutGroup/005:RockLayoutItem (5)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.2892,
+        "Y": 0.515,
+        "Z": -0.0419
+      },
+      "OriginalLocalRotation": {
+        "X": -0.40646935,
+        "Y": 0.4828785,
+        "Z": 0.20763335,
+        "W": 0.7473282
+      },
+      "OriginalLocalEuler": {
+        "X": 306.09363,
+        "Y": 69.820244,
+        "Z": 351.97818
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.2892,
+        "Y": 0.515,
+        "Z": -0.0419
+      },
+      "OriginalHolderRotation": {
+        "X": -0.40646935,
+        "Y": 0.4828785,
+        "Z": 0.20763335,
+        "W": 0.7473282
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|6|001:RockLayoutGroup/006:RockLayoutItem (6)",
+      "Number": 7,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 6,
+      "SlotPath": "001:RockLayoutGroup/006:RockLayoutItem (6)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.21350777,
+        "Y": 0.708,
+        "Z": -0.2282854
+      },
+      "OriginalLocalRotation": {
+        "X": -0.05602951,
+        "Y": 0.69013953,
+        "Z": 0.28495574,
+        "W": -0.6628487
+      },
+      "OriginalLocalEuler": {
+        "X": 341.3951,
+        "Y": 272.48767,
+        "Z": 331.30182
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.21350777,
+        "Y": 0.708,
+        "Z": -0.2282854
+      },
+      "OriginalHolderRotation": {
+        "X": -0.05602951,
+        "Y": 0.69013953,
+        "Z": 0.28495574,
+        "W": -0.6628487
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|7|001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "Number": 8,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 7,
+      "SlotPath": "001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.2782,
+        "Y": 0.6587,
+        "Z": 0.1388
+      },
+      "OriginalLocalRotation": {
+        "X": 0.30119646,
+        "Y": 0.083100766,
+        "Z": 0.19882256,
+        "W": -0.9288943
+      },
+      "OriginalLocalEuler": {
+        "X": 323.658,
+        "Y": 357.53708,
+        "Z": 336.64566
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.2782,
+        "Y": 0.6587,
+        "Z": 0.1388
+      },
+      "OriginalHolderRotation": {
+        "X": 0.30119646,
+        "Y": 0.083100766,
+        "Z": 0.19882256,
+        "W": -0.9288943
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|8|001:RockLayoutGroup/008:RockLayoutItem (8)",
+      "Number": 9,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 8,
+      "SlotPath": "001:RockLayoutGroup/008:RockLayoutItem (8)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.093,
+        "Y": 0.71,
+        "Z": 0.1388
+      },
+      "OriginalLocalRotation": {
+        "X": -0.029972376,
+        "Y": 0.7493241,
+        "Z": 0.21772408,
+        "W": -0.62466896
+      },
+      "OriginalLocalEuler": {
+        "X": 343.21112,
+        "Y": 262.51163,
+        "Z": 340.66812
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.093,
+        "Y": 0.71,
+        "Z": 0.1388
+      },
+      "OriginalHolderRotation": {
+        "X": -0.029972376,
+        "Y": 0.7493241,
+        "Z": 0.21772408,
+        "W": -0.62466896
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|9|001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "Number": 10,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 9,
+      "SlotPath": "001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.283,
+        "Y": 0.71,
+        "Z": -0.185
+      },
+      "OriginalLocalRotation": {
+        "X": -0.014553478,
+        "Y": 0.96508396,
+        "Z": -0.04682282,
+        "W": -0.25731063
+      },
+      "OriginalLocalEuler": {
+        "X": 5.6162663,
+        "Y": 209.84656,
+        "Z": 359.77002
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.283,
+        "Y": 0.71,
+        "Z": -0.185
+      },
+      "OriginalHolderRotation": {
+        "X": -0.014553478,
+        "Y": 0.96508396,
+        "Z": -0.04682282,
+        "W": -0.25731063
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|10|001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "Number": 11,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 10,
+      "SlotPath": "001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.397,
+        "Y": 0.71,
+        "Z": 0.132
+      },
+      "OriginalLocalRotation": {
+        "X": -0.22511856,
+        "Y": 0.7258222,
+        "Z": 0.38774893,
+        "W": 0.52168435
+      },
+      "OriginalLocalEuler": {
+        "X": 307.08374,
+        "Y": 104.8947,
+        "Z": 7.4106975
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.397,
+        "Y": 0.71,
+        "Z": 0.132
+      },
+      "OriginalHolderRotation": {
+        "X": -0.22511856,
+        "Y": 0.7258222,
+        "Z": 0.38774893,
+        "W": 0.52168435
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "Number": 12,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 11,
+      "SlotPath": "001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.059,
+        "Y": 0.8878,
+        "Z": 0.13047495
+      },
+      "OriginalLocalRotation": {
+        "X": 0.11087184,
+        "Y": 0.9813353,
+        "Z": 0.0020765532,
+        "W": -0.15711214
+      },
+      "OriginalLocalEuler": {
+        "X": 357.7698,
+        "Y": 197.94672,
+        "Z": 12.539746
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.059,
+        "Y": 0.8878,
+        "Z": 0.13047495
+      },
+      "OriginalHolderRotation": {
+        "X": 0.11087184,
+        "Y": 0.9813353,
+        "Z": 0.0020765532,
+        "W": -0.15711214
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "Number": 13,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 12,
+      "SlotPath": "001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.356,
+        "Y": 0.7947,
+        "Z": -0.077
+      },
+      "OriginalLocalRotation": {
+        "X": 0.33507544,
+        "Y": 0.89054066,
+        "Z": 0.18829903,
+        "W": -0.24332121
+      },
+      "OriginalLocalEuler": {
+        "X": 330.1033,
+        "Y": 200.75298,
+        "Z": 35.641068
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.356,
+        "Y": 0.7947,
+        "Z": -0.077
+      },
+      "OriginalHolderRotation": {
+        "X": 0.33507544,
+        "Y": 0.89054066,
+        "Z": 0.18829903,
+        "W": -0.24332121
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "Number": 14,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 13,
+      "SlotPath": "001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.181,
+        "Y": 0.9256,
+        "Z": -0.158
+      },
+      "OriginalLocalRotation": {
+        "X": 0.195087,
+        "Y": -0.5319897,
+        "Z": 0.087341554,
+        "W": -0.8193286
+      },
+      "OriginalLocalEuler": {
+        "X": 346.89413,
+        "Y": 68.443016,
+        "Z": 338.89548
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.181,
+        "Y": 0.9256,
+        "Z": -0.158
+      },
+      "OriginalHolderRotation": {
+        "X": 0.195087,
+        "Y": -0.5319897,
+        "Z": 0.087341554,
+        "W": -0.8193286
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "Number": 15,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 14,
+      "SlotPath": "001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.3285,
+        "Y": 0.8794,
+        "Z": -0.2571
+      },
+      "OriginalLocalRotation": {
+        "X": 0.16743909,
+        "Y": -0.9723176,
+        "Z": -0.13285951,
+        "W": 0.094398744
+      },
+      "OriginalLocalEuler": {
+        "X": 346.89413,
+        "Y": 193.54224,
+        "Z": 338.89548
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.3285,
+        "Y": 0.8794,
+        "Z": -0.2571
+      },
+      "OriginalHolderRotation": {
+        "X": 0.16743909,
+        "Y": -0.9723176,
+        "Z": -0.13285951,
+        "W": 0.094398744
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "Number": 16,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 15,
+      "SlotPath": "001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": -0.345,
+        "Y": 0.889,
+        "Z": 0.28
+      },
+      "OriginalLocalRotation": {
+        "X": 0.4386138,
+        "Y": -0.40809944,
+        "Z": 0.0074942205,
+        "W": 0.8006352
+      },
+      "OriginalLocalEuler": {
+        "X": 45.109417,
+        "Y": 293.56433,
+        "Z": 330.64304
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": -0.345,
+        "Y": 0.889,
+        "Z": 0.28
+      },
+      "OriginalHolderRotation": {
+        "X": 0.4386138,
+        "Y": -0.40809944,
+        "Z": 0.0074942205,
+        "W": 0.8006352
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "Number": 17,
+      "GroupKey": "001:RockLayoutGroup",
+      "GroupCapacity": 17,
+      "NativeLayoutIndex": 16,
+      "SlotPath": "001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "ParentPath": "001:RockLayoutGroup",
+      "OriginalLocalPosition": {
+        "X": 0.295,
+        "Y": 0.889,
+        "Z": 0.22
+      },
+      "OriginalLocalRotation": {
+        "X": 0.14295593,
+        "Y": -0.15164159,
+        "Z": -0.2589197,
+        "W": 0.94314843
+      },
+      "OriginalLocalEuler": {
+        "X": 11.018817,
+        "Y": 338.4796,
+        "Z": 327.19763
+      },
+      "OriginalLocalScale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "OriginalHolderPosition": {
+        "X": 0.295,
+        "Y": 0.889,
+        "Z": 0.22
+      },
+      "OriginalHolderRotation": {
+        "X": 0.14295593,
+        "Y": -0.15164159,
+        "Z": -0.2589197,
+        "W": 0.94314843
+      }
+    }
+  ],
+  "Adjustments": [
+    {
+      "Key": "001:RockLayoutGroup|0|001:RockLayoutGroup/000:RockLayoutItem",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|10|001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "PositionOffset": {
+        "X": 0.060000002,
+        "Y": 0,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0.07
+      },
+      "RotationOffsetDegrees": {
+        "X": 30,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "PositionOffset": {
+        "X": -0.16,
+        "Y": 0.02,
+        "Z": 0.05
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "PositionOffset": {
+        "X": -0.23,
+        "Y": -0.11,
+        "Z": -0.080000006
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.08,
+        "Z": 0.22
+      },
+      "RotationOffsetDegrees": {
+        "X": 1,
+        "Y": 3,
+        "Z": -42
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "PositionOffset": {
+        "X": -0.1,
+        "Y": 0,
+        "Z": -0.080000006
+      },
+      "RotationOffsetDegrees": {
+        "X": 38,
+        "Y": -105,
+        "Z": 5
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|2|001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "PositionOffset": {
+        "X": -0.08,
+        "Y": 0,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 2,
+        "Y": 37,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|3|001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "PositionOffset": {
+        "X": -0.14,
+        "Y": 0,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|4|001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|7|001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "PositionOffset": {
+        "X": -0.03,
+        "Y": 0,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|9|001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.02,
+        "Z": 0
+      },
+      "RotationOffsetDegrees": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      }
+    }
+  ],
+  "CurrentPoses": [
+    {
+      "Key": "001:RockLayoutGroup|0|001:RockLayoutGroup/000:RockLayoutItem",
+      "LocalPosition": {
+        "X": 0,
+        "Y": 0.3054,
+        "Z": 0
+      },
+      "LocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "HolderPosition": {
+        "X": 0,
+        "Y": 0.30539703,
+        "Z": 0
+      },
+      "HolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0,
+        "W": 1.0000001
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|1|001:RockLayoutGroup/001:RockLayoutItem (1)",
+      "LocalPosition": {
+        "X": -0.3602,
+        "Y": 0.328,
+        "Z": -0.0107
+      },
+      "LocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "HolderPosition": {
+        "X": -0.36013448,
+        "Y": 0.32800293,
+        "Z": -0.010723762
+      },
+      "HolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0,
+        "W": 1.0000001
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|2|001:RockLayoutGroup/002:RockLayoutItem (2)",
+      "LocalPosition": {
+        "X": 0.212,
+        "Y": 0.335,
+        "Z": 0
+      },
+      "LocalEuler": {
+        "X": 2.0000002,
+        "Y": 37.000004,
+        "Z": 5.339338E-08
+      },
+      "HolderPosition": {
+        "X": 0.2119796,
+        "Y": 0.33499908,
+        "Z": -8.806586E-06
+      },
+      "HolderRotation": {
+        "X": 0.016550532,
+        "Y": 0.31725636,
+        "Z": -0.0055377297,
+        "W": 0.94817936
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|3|001:RockLayoutGroup/003:RockLayoutItem (3)",
+      "LocalPosition": {
+        "X": 0.2129,
+        "Y": 0.4793,
+        "Z": -0.0901
+      },
+      "LocalEuler": {
+        "X": -0,
+        "Y": 0,
+        "Z": 0
+      },
+      "HolderPosition": {
+        "X": 0.21289924,
+        "Y": 0.47930145,
+        "Z": -0.09013946
+      },
+      "HolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0,
+        "W": 1.0000001
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|4|001:RockLayoutGroup/004:RockLayoutItem (4)",
+      "LocalPosition": {
+        "X": -0.021,
+        "Y": 0.515,
+        "Z": 0.0529
+      },
+      "LocalEuler": {
+        "X": -0,
+        "Y": -0,
+        "Z": 19.082983
+      },
+      "HolderPosition": {
+        "X": -0.020964492,
+        "Y": 0.5149994,
+        "Z": 0.05285602
+      },
+      "HolderRotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0.16576183,
+        "W": 0.98616594
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|5|001:RockLayoutGroup/005:RockLayoutItem (5)",
+      "LocalPosition": {
+        "X": -0.2892,
+        "Y": 0.515,
+        "Z": -0.0419
+      },
+      "LocalEuler": {
+        "X": 306.09363,
+        "Y": 69.820244,
+        "Z": 351.97818
+      },
+      "HolderPosition": {
+        "X": -0.289198,
+        "Y": 0.5149994,
+        "Z": -0.041864697
+      },
+      "HolderRotation": {
+        "X": -0.40646937,
+        "Y": 0.48287857,
+        "Z": 0.20763335,
+        "W": 0.7473283
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|6|001:RockLayoutGroup/006:RockLayoutItem (6)",
+      "LocalPosition": {
+        "X": 0.21350777,
+        "Y": 0.708,
+        "Z": -0.2282854
+      },
+      "LocalEuler": {
+        "X": 341.3951,
+        "Y": 272.48767,
+        "Z": 331.30182
+      },
+      "HolderPosition": {
+        "X": 0.21352124,
+        "Y": 0.7080002,
+        "Z": -0.22830553
+      },
+      "HolderRotation": {
+        "X": -0.056029506,
+        "Y": 0.69013965,
+        "Z": 0.28495577,
+        "W": -0.66284883
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|7|001:RockLayoutGroup/007:RockLayoutItem (7)",
+      "LocalPosition": {
+        "X": 0.2482,
+        "Y": 0.6587,
+        "Z": 0.1388
+      },
+      "LocalEuler": {
+        "X": 323.658,
+        "Y": 357.53708,
+        "Z": 336.64566
+      },
+      "HolderPosition": {
+        "X": 0.24820767,
+        "Y": 0.65869904,
+        "Z": 0.13875563
+      },
+      "HolderRotation": {
+        "X": 0.3011965,
+        "Y": 0.083100766,
+        "Z": 0.19882259,
+        "W": -0.9288944
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|8|001:RockLayoutGroup/008:RockLayoutItem (8)",
+      "LocalPosition": {
+        "X": -0.093,
+        "Y": 0.71,
+        "Z": 0.1388
+      },
+      "LocalEuler": {
+        "X": 343.21112,
+        "Y": 262.51163,
+        "Z": 340.66812
+      },
+      "HolderPosition": {
+        "X": -0.09305152,
+        "Y": 0.7099991,
+        "Z": 0.13881607
+      },
+      "HolderRotation": {
+        "X": -0.029972374,
+        "Y": 0.7493241,
+        "Z": 0.2177241,
+        "W": -0.6246691
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|9|001:RockLayoutGroup/009:RockLayoutItem (9)",
+      "LocalPosition": {
+        "X": -0.283,
+        "Y": 0.72999996,
+        "Z": -0.185
+      },
+      "LocalEuler": {
+        "X": 5.6162663,
+        "Y": 209.84656,
+        "Z": 359.77002
+      },
+      "HolderPosition": {
+        "X": -0.28300446,
+        "Y": 0.73000336,
+        "Z": -0.18506654
+      },
+      "HolderRotation": {
+        "X": -0.014553479,
+        "Y": 0.9650841,
+        "Z": -0.046822824,
+        "W": -0.25731063
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|10|001:RockLayoutGroup/010:RockLayoutItem (10)",
+      "LocalPosition": {
+        "X": -0.337,
+        "Y": 0.71,
+        "Z": 0.132
+      },
+      "LocalEuler": {
+        "X": 307.08374,
+        "Y": 104.8947,
+        "Z": 7.4106975
+      },
+      "HolderPosition": {
+        "X": -0.33701533,
+        "Y": 0.7099991,
+        "Z": 0.13194838
+      },
+      "HolderRotation": {
+        "X": -0.22511859,
+        "Y": 0.72582227,
+        "Z": 0.387749,
+        "W": 0.5216844
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|11|001:RockLayoutGroup/011:RockLayoutItem (11)",
+      "LocalPosition": {
+        "X": -0.059,
+        "Y": 0.8878,
+        "Z": 0.060474955
+      },
+      "LocalEuler": {
+        "X": 27.000769,
+        "Y": 204.94495,
+        "Z": 14.0927925
+      },
+      "HolderPosition": {
+        "X": -0.059059568,
+        "Y": 0.8878021,
+        "Z": 0.060497154
+      },
+      "HolderRotation": {
+        "X": 0.06643037,
+        "Y": 0.94843465,
+        "Z": -0.2519825,
+        "W": -0.18045443
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|12|001:RockLayoutGroup/012:RockLayoutItem (12)",
+      "LocalPosition": {
+        "X": 0.19600001,
+        "Y": 0.8147,
+        "Z": -0.026999999
+      },
+      "LocalEuler": {
+        "X": 330.1033,
+        "Y": 200.75298,
+        "Z": 35.641068
+      },
+      "HolderPosition": {
+        "X": 0.19596605,
+        "Y": 0.81469727,
+        "Z": -0.02695541
+      },
+      "HolderRotation": {
+        "X": 0.33507547,
+        "Y": 0.8905407,
+        "Z": 0.18829906,
+        "W": -0.24332124
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|13|001:RockLayoutGroup/013:RockLayoutItem (13)",
+      "LocalPosition": {
+        "X": -0.04900001,
+        "Y": 0.8156,
+        "Z": -0.238
+      },
+      "LocalEuler": {
+        "X": 346.89413,
+        "Y": 68.443016,
+        "Z": 338.89548
+      },
+      "HolderPosition": {
+        "X": -0.049027897,
+        "Y": 0.81559753,
+        "Z": -0.23801407
+      },
+      "HolderRotation": {
+        "X": 0.19508702,
+        "Y": -0.5319897,
+        "Z": 0.08734156,
+        "W": -0.81932867
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|14|001:RockLayoutGroup/014:RockLayoutItem (14)",
+      "LocalPosition": {
+        "X": -0.3285,
+        "Y": 0.9594,
+        "Z": -0.037099987
+      },
+      "LocalEuler": {
+        "X": 348.91895,
+        "Y": 196.02634,
+        "Z": 296.3487
+      },
+      "HolderPosition": {
+        "X": -0.32848078,
+        "Y": 0.95939636,
+        "Z": -0.0371592
+      },
+      "HolderRotation": {
+        "X": 0.5083121,
+        "Y": -0.8445276,
+        "Z": -0.1544007,
+        "W": 0.06747234
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|15|001:RockLayoutGroup/015:RockLayoutItem (15)",
+      "LocalPosition": {
+        "X": -0.345,
+        "Y": 0.889,
+        "Z": 0.28
+      },
+      "LocalEuler": {
+        "X": 45.109417,
+        "Y": 293.56433,
+        "Z": 330.64304
+      },
+      "HolderPosition": {
+        "X": -0.34498078,
+        "Y": 0.88899994,
+        "Z": 0.2800548
+      },
+      "HolderRotation": {
+        "X": 0.43861386,
+        "Y": -0.40809947,
+        "Z": 0.007494226,
+        "W": 0.8006353
+      }
+    },
+    {
+      "Key": "001:RockLayoutGroup|16|001:RockLayoutGroup/016:RockLayoutItem (16)",
+      "LocalPosition": {
+        "X": 0.195,
+        "Y": 0.889,
+        "Z": 0.13999999
+      },
+      "LocalEuler": {
+        "X": 3.6819413,
+        "Y": 235.72696,
+        "Z": 2.3010895
+      },
+      "HolderPosition": {
+        "X": 0.19505113,
+        "Y": 0.88899994,
+        "Z": 0.1399831
+      },
+      "HolderRotation": {
+        "X": -0.0027310103,
+        "Y": -0.8837309,
+        "Z": 0.037774853,
+        "W": 0.4664607
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ToniMacaroni/RedLoader/main/MetadataSchema.json",
+  "id": "SkullStorage",
+  "name": "Skull & Small Rock Storage",
+  "author": "Ibrahim / OpenAI",
+  "version": "0.4.4",
+  "description": "Skull and Small Rock Storage with Kelvin's Get Small Rocks / Fill Holders command, 360 small-rock capacity, a 256-rock visible pile and custom book artwork. Single player.",
+  "loaderVersion": "0.8.6",
+  "type": "Mod",
+  "platform": "Client"
+}

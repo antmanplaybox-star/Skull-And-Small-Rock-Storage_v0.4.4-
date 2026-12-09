@@ -1,0 +1,838 @@
+{
+  "SchemaVersion": 1,
+  "RecipeId": 817220,
+  "ItemId": 476,
+  "SourceSignature": "bbe5d32f472d5952b04517b40f597d2b7c8922cc1efa02b4fdd8850bb0021d12",
+  "ExportedUtc": "2026-11-14T02:50:16.7033868Z",
+  "Coordinates": "Metres in Small Rock Storage root-local coordinates; rotations are Unity Euler XYZ degrees around each piece\u0027s centre; scales are relative to the original piece.",
+  "Sources": [
+    {
+      "Key": "000:Renderables/000:Stick|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 1",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": 0.36543936,
+        "Y": 0.51434445,
+        "Z": -0.31735772
+      }
+    },
+    {
+      "Key": "000:Renderables/001:Stick (1)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 2",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": 0.37738115,
+        "Y": 0.51250386,
+        "Z": 0.22678292
+      }
+    },
+    {
+      "Key": "000:Renderables/002:Stick (2)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 3",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": 0.32257262,
+        "Y": 0.5289509,
+        "Z": 0.27074343
+      }
+    },
+    {
+      "Key": "000:Renderables/003:Stick (3)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 4",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": 0.3263544,
+        "Y": 0.5168905,
+        "Z": -0.3058095
+      }
+    },
+    {
+      "Key": "000:Renderables/004:Stick (4)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 5",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.47619325,
+        "Y": 0.51355004,
+        "Z": -0.2983918
+      }
+    },
+    {
+      "Key": "000:Renderables/005:Stick (5)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 6",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.46674556,
+        "Y": 0.5029992,
+        "Z": 0.23861583
+      }
+    },
+    {
+      "Key": "000:Renderables/006:Stick (6)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 7",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.41350627,
+        "Y": 0.47956684,
+        "Z": -0.2983918
+      }
+    },
+    {
+      "Key": "000:Renderables/007:Stick (7)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 8",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.40730256,
+        "Y": 0.5380434,
+        "Z": 0.26205334
+      }
+    },
+    {
+      "Key": "000:Renderables/008:Stick (8)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 9",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.024709553,
+        "Y": 0.23537737,
+        "Z": 0.06591224
+      }
+    },
+    {
+      "Key": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 10",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.001305759,
+        "Y": 0.2167539,
+        "Z": -0.13325135
+      }
+    },
+    {
+      "Key": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 11",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.020657748,
+        "Y": 0.5812938,
+        "Z": 0.26559067
+      }
+    },
+    {
+      "Key": "000:Renderables/011:Stick (11)|BranchABMesh|0",
+      "Name": "BranchABMesh / piece 12",
+      "VertexCount": 2808,
+      "TriangleCount": 4982,
+      "Position": {
+        "X": -0.021298528,
+        "Y": 0.590415,
+        "Z": -0.30390579
+      }
+    },
+    {
+      "Key": "003:SnowRemover|Cube|0",
+      "Name": "Cube / piece 13",
+      "VertexCount": 24,
+      "TriangleCount": 12,
+      "Position": {
+        "X": -0.061100006,
+        "Y": 0.08499999,
+        "Z": -0.023400001
+      }
+    },
+    {
+      "Key": "006:GrassRemover|unitCube|0",
+      "Name": "unitCube / piece 14",
+      "VertexCount": 14,
+      "TriangleCount": 12,
+      "Position": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0.036000013
+      }
+    }
+  ],
+  "Pieces": [
+    {
+      "Id": "original-0",
+      "SourceKey": "000:Renderables/000:Stick|BranchABMesh|0",
+      "Name": "Piece 1",
+      "Position": {
+        "X": 0.36543936,
+        "Y": 0.51434445,
+        "Z": -0.31735772
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-1",
+      "SourceKey": "000:Renderables/001:Stick (1)|BranchABMesh|0",
+      "Name": "Piece 2",
+      "Position": {
+        "X": 0.37738115,
+        "Y": 0.51250386,
+        "Z": 0.22678292
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-2",
+      "SourceKey": "000:Renderables/002:Stick (2)|BranchABMesh|0",
+      "Name": "Piece 3",
+      "Position": {
+        "X": 0.32257262,
+        "Y": 0.5289509,
+        "Z": 0.27074343
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-3",
+      "SourceKey": "000:Renderables/003:Stick (3)|BranchABMesh|0",
+      "Name": "Piece 4",
+      "Position": {
+        "X": 0.3263544,
+        "Y": 0.5168905,
+        "Z": -0.3058095
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-4",
+      "SourceKey": "000:Renderables/004:Stick (4)|BranchABMesh|0",
+      "Name": "Piece 5",
+      "Position": {
+        "X": -0.47619325,
+        "Y": 0.51355004,
+        "Z": -0.2983918
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-5",
+      "SourceKey": "000:Renderables/005:Stick (5)|BranchABMesh|0",
+      "Name": "Piece 6",
+      "Position": {
+        "X": -0.46674556,
+        "Y": 0.5029992,
+        "Z": 0.23861583
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-6",
+      "SourceKey": "000:Renderables/006:Stick (6)|BranchABMesh|0",
+      "Name": "Piece 7",
+      "Position": {
+        "X": -0.41350627,
+        "Y": 0.47956684,
+        "Z": -0.2983918
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-7",
+      "SourceKey": "000:Renderables/007:Stick (7)|BranchABMesh|0",
+      "Name": "Piece 8",
+      "Position": {
+        "X": -0.40730256,
+        "Y": 0.5380434,
+        "Z": 0.26205334
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-8",
+      "SourceKey": "000:Renderables/008:Stick (8)|BranchABMesh|0",
+      "Name": "Piece 9",
+      "Position": {
+        "X": -0.02471,
+        "Y": 0.23538,
+        "Z": 0.06591
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-9",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.21675,
+        "Z": -0.13325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-10",
+      "SourceKey": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "Piece 11",
+      "Position": {
+        "X": -0.02066,
+        "Y": 0.58129,
+        "Z": 0.26559
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-11",
+      "SourceKey": "000:Renderables/011:Stick (11)|BranchABMesh|0",
+      "Name": "Piece 12",
+      "Position": {
+        "X": -0.0213,
+        "Y": 0.59042,
+        "Z": -0.30391
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-12",
+      "SourceKey": "003:SnowRemover|Cube|0",
+      "Name": "Piece 13",
+      "Position": {
+        "X": -0.061100006,
+        "Y": 0.08499999,
+        "Z": -0.023400001
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "original-13",
+      "SourceKey": "006:GrassRemover|unitCube|0",
+      "Name": "Piece 14",
+      "Position": {
+        "X": 0,
+        "Y": 0,
+        "Z": -0.036000013
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "3452275aa77d4c8097bf9a744b5a5591",
+      "SourceKey": "000:Renderables/008:Stick (8)|BranchABMesh|0",
+      "Name": "Piece 9 copy",
+      "Position": {
+        "X": -0.02471,
+        "Y": 0.27538,
+        "Z": 0.09591
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 180,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "25f5e6ca176f4b318e0ec8dd1caf28ef",
+      "SourceKey": "000:Renderables/008:Stick (8)|BranchABMesh|0",
+      "Name": "Piece 9 copy copy",
+      "Position": {
+        "X": -0.02471,
+        "Y": 0.32538,
+        "Z": 0.12591
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "3af4be89103547b2aa6498745b8840dd",
+      "SourceKey": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "Piece 11 copy",
+      "Position": {
+        "X": -0.02066,
+        "Y": 0.55129,
+        "Z": 0.22559
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "715829bfd23b4920a15c41e0d0589cb0",
+      "SourceKey": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "Piece 11 copy copy",
+      "Position": {
+        "X": -0.02066,
+        "Y": 0.51129,
+        "Z": 0.19559
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 180,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "7f12e55c5eeb4eb7bc8c2e3108a90490",
+      "SourceKey": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "Piece 11 copy copy copy",
+      "Position": {
+        "X": -0.02066,
+        "Y": 0.47129,
+        "Z": 0.16559
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "d75f3f74e20f4fc1ba5cb812b9b9a4ef",
+      "SourceKey": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "Piece 11 copy copy copy copy",
+      "Position": {
+        "X": -0.02066,
+        "Y": 0.43129,
+        "Z": 0.14559
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "039858f54ee54b04a59f1a1e3aff9788",
+      "SourceKey": "000:Renderables/008:Stick (8)|BranchABMesh|0",
+      "Name": "Piece 9 copy",
+      "Position": {
+        "X": -0.02471,
+        "Y": 0.20538,
+        "Z": 0.03591
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "ebc289594a404e70bbb247c7f5ab2283",
+      "SourceKey": "000:Renderables/008:Stick (8)|BranchABMesh|0",
+      "Name": "Piece 9 copy copy",
+      "Position": {
+        "X": -0.02471,
+        "Y": 0.17538,
+        "Z": 0.00591
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "3dd5e906f2434b839784182846904f26",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10 copy",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.16675,
+        "Z": -0.09325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "02b4e692e51049959a5ab9eb5abc3f67",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10 copy copy",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.14674999,
+        "Z": -0.04325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "6e10f927b2324905adf3eb11a1a1e2f6",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10 copy",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.26675,
+        "Z": -0.15325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 180,
+        "Z": -2
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "835e9e5a6d1b4922b60f02e90a15674c",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10 copy copy",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.29675,
+        "Z": -0.18325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "a088668b229a49d7919176b78d14bed8",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10 copy copy copy",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.33675,
+        "Z": -0.20325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 180,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "569c7521149543d1acda5e84736d5023",
+      "SourceKey": "000:Renderables/009:Stick (9)|BranchABMesh|0",
+      "Name": "Piece 10 copy copy copy copy",
+      "Position": {
+        "X": -0.00131,
+        "Y": 0.37675002,
+        "Z": -0.23325
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "460a10aef04142f4a159cf9c5a3b913d",
+      "SourceKey": "000:Renderables/011:Stick (11)|BranchABMesh|0",
+      "Name": "Piece 12 copy",
+      "Position": {
+        "X": -0.0213,
+        "Y": 0.52042,
+        "Z": -0.27391
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 180,
+        "Z": -4
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "5c641221bec2437bb1ddfe46fbee4829",
+      "SourceKey": "000:Renderables/011:Stick (11)|BranchABMesh|0",
+      "Name": "Piece 12 copy copy",
+      "Position": {
+        "X": -0.0213,
+        "Y": 0.48042002,
+        "Z": -0.25391
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "9fff8a84264248ce8c2289283ad357af",
+      "SourceKey": "000:Renderables/011:Stick (11)|BranchABMesh|0",
+      "Name": "Piece 12 copy copy copy",
+      "Position": {
+        "X": -0.0213,
+        "Y": 0.44042,
+        "Z": -0.23391
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    },
+    {
+      "Id": "ed694899363b49b2ba1b5675f30f831f",
+      "SourceKey": "000:Renderables/010:Stick (10)|BranchABMesh|0",
+      "Name": "Piece 11 copy copy copy copy copy",
+      "Position": {
+        "X": -0.02066,
+        "Y": 0.39129,
+        "Z": 0.12559
+      },
+      "Rotation": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "Scale": {
+        "X": 1,
+        "Y": 1,
+        "Z": 1
+      },
+      "Visible": true
+    }
+  ]
+}

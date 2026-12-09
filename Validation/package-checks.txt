@@ -1,0 +1,8 @@
+PASS Release build against supplied game and loader references with zero warnings and errors.
+PASS 29 production radius assertions with engine stand-ins for 4x defaults, distant pickup discovery and virtual activation, native resource and holder searches, actor and order isolation, nested scaling, exception cleanup and live setting changes.
+PASS previous pickup, storage, construction, calibrated layout and notebook regression suites.
+PASS compiled native API binding audit, eight added concrete search targets, settings UI registration and pickup crash regression guard.
+PASS exact supplied BookArtwokPage1.png embedded. The three calibration/layout JSONs retain their previous hashes.
+PASS release DLL and both 0.4.4 manifests match. Archive CRC, all per-entry SHA-256 digests and installation paths verified.
+PASS packaged runtime contains the mod DLL and manifest. Build outputs, native game/loader binaries and user logs are excluded.
+LIMIT the new native radius behavior and updated book rendering require in-game verification. The previous v0.4.3 gathering behavior was confirmed by Ibrahim.

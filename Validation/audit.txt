@@ -1,0 +1,30 @@
+PASS native signature: Sons.Crafting.Structures.ScrewStructureManager.OnBeforeLoad -> BeforeStructureLoad
+PASS native signature: Sons.Weapon.BlueprintBookController.Initialize -> BeforeBook
+PASS native signature: Sons.Weapon.BlueprintBookController.UpdatePageLocalization -> BookLabels
+PASS native signature: Sons.Inventory.StructureStorage.ValidateItemPlacement -> ValidateStorage
+PASS native signature: Sons.Inventory.ItemInstanceManager.TryAddItems -> AddItems
+PASS native signature: Sons.Inventory.ItemInstanceManager.TryAddItem -> AddInstance
+PASS native signature: Sons.Inventory.ItemInstanceManager.DeserializeItemsFromExternalData -> Deserialized
+PASS native signature: Sons.Inventory.InWorldLayoutItemGroup.Sons_Ai_Vail_Inventory_IVailDropTarget_TryAddItem -> AiDeposit
+PASS native signature: Sons.Inventory.InWorldLayoutItemGroup.GetNonUniqueCollectionValues -> SmallRockVisualCounts
+PASS native signature: Sons.Inventory.InWorldLayoutItemGroup.RefreshItems -> SmallRockPositions
+PASS native signature: Sons.Inventory.InWorldLayoutItemGroup.Update -> SmallRockReadout
+PASS native signature: Sons.Inventory.InWorldLayoutItemGroup.TryAddItem -> SmallRockContentsChanged
+PASS native signature: Sons.Inventory.InWorldLayoutItemGroup.TryRemoveItem -> SmallRockContentsChanged
+PASS thirteen concrete native storage targets, two private holders plus own source lifecycle marker and matching SDK item IDs; no open-generic patches.
+PASS native setup timing, no external profile dependency, no editors/preview or weak save callbacks; only the active-order typed pickup snapshot is allowed.
+PASS owned prefab clones, both recipe databases, before-load baked template, ID collision guards and shared two-structure book page.
+PASS 360 native capacity, 256 bounded native visuals, scope guards, native index/quota updates and read-only visual-count correction.
+PASS owned actual content-root reconciliation, synchronized native index pools, no inventory/pose/model writes and cached update fallback.
+PASS after-native-Update count text refresh, own active holder/UI scope and real saved item quantity without visual/inventory changes.
+PASS complete embedded book PNG, unchanged pixel-loading path, active page material refresh and no texture streaming/GPU readback.
+PASS unchanged exact socket/frame/skull calibration resources, paired native construction and no global item/vanilla quota writes.
+PASS crash guard: no pickup spawn/pool/destruction detours; source discovery uses OnEnable/SetItemInstance.
+PASS eight concrete native search bindings, active Small Rocks actor/type guards, exception cleanup and registered mod setting.
+PASS 42 Kelvin native hook bindings, including lazy pickup work, notebook lifecycle, holder state and proven pickup activation/instance events.
+PASS separate collision-free AI identity, boxed native type insertion with payload verification, native small-rock appearance and no Long Stick DLL dependency.
+PASS production notebook appending/deduplication and Long Stick runtime-owner compatibility without shared native order mutation.
+PASS event-based loose-pickup tracking, stored/carried exclusions, pooled-source removal, lazy gathering and exception-safe task/carry scopes.
+PASS own Small Rock Storage AI identity/fullness, real 360-capacity queries, partial delivery clipping and before-load/world-exit lifecycle.
+PASS regular item pool, throttled typed scene fallback, physical pickup roots and live identity checks through actual source/AI handoff, plus native virtual activation and actor ownership.
+Static audit passed. This does not execute the game's native implementations.
